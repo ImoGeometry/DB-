@@ -1,0 +1,11 @@
+# 含密钥，永不提交
+config.env
+.env
+*.local.env
+
+# 运行产物
+attachments_meta.jsonl
+processed_state.json
+*.bin
+__pycache__/
+*.pyc
